@@ -1,4 +1,4 @@
--- Needs Project Title v3.7+
+-- Needs Project Title v3.8+
 
 local userpatch = require("userpatch")
 
@@ -26,4 +26,4 @@ local function patchCoverBrowser(plugin)
     end
 end
 
-userpatch.registerPatchPluginFunc("coverbrowser", patchCoverBrowser)
+userpatch.registerPatchPluginFunc("projecttitle", patchCoverBrowser)

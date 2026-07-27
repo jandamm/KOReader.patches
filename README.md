@@ -102,7 +102,7 @@ You can modify `max_cover_dimension` if you prefer another size.
 **Warning: Setting the size too big produces performance issues in Project Title.**
 Make sure to disable this patch and recreate all metadata before creating an issue for Project Title.
 
-This requires Project Title v3.7+
+This requires Project Title v3.8+
 
 ## [2-pt-progressbar-and-percentage](2-pt-progressbar-and-percentage.lua)
 
@@ -114,7 +114,7 @@ You can enable set `percentage_decimal_places` to show a more precise percentage
 
 ![](resources/pt-state-percentage.png)
 
-This requires Project Title v3.7+
+This requires Project Title v3.8+
 
 ## [2-pt-progressbar-koboclara-full](2-pt-progressbar-koboclara-full.lua)
 

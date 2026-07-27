@@ -1,4 +1,4 @@
--- Needs Project Title v3.7+
+-- Needs Project Title v3.8+
 
 --[[ 
 This patch lets you increase the size of all (created while this patch is active) cover images.
@@ -20,4 +20,4 @@ local function patchCoverBrowser(plugin)
     BIM.max_cover_dimen = max_cover_dimension
 end
 
-userpatch.registerPatchPluginFunc("coverbrowser", patchCoverBrowser)
+userpatch.registerPatchPluginFunc("projecttitle", patchCoverBrowser)

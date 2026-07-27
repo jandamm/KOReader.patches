@@ -1,4 +1,4 @@
--- Needs Project Title v3.7+
+-- Needs Project Title v3.8+
 
 -- if true it will show "Reading: 42%" instead of showing the percentage in a new line
 local show_with_state = true
@@ -32,4 +32,4 @@ local function patchCoverBrowser(plugin)
     end
 end
 
-userpatch.registerPatchPluginFunc("coverbrowser", patchCoverBrowser)
+userpatch.registerPatchPluginFunc("projecttitle", patchCoverBrowser)

@@ -1,6 +1,6 @@
 --[[
 This user patch is for use with the Project: Title plugin.
-It requires v3.5.
+It requires v3.8.
 
 The Patch allows you to modify the maximum progress bar width.
 
@@ -31,4 +31,4 @@ local function patchCoverBrowser(plugin)
     ptutil.list_defaults.progress_bar_pages_per_pixel = 3
 end
 
-userpatch.registerPatchPluginFunc("coverbrowser", patchCoverBrowser)
+userpatch.registerPatchPluginFunc("projecttitle", patchCoverBrowser)
